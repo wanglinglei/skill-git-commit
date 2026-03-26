@@ -1,6 +1,6 @@
 ---
 name: git-commit
-description: Create safe and clear git commits, including change inspection, commit message generation, and commit execution. Use when the user asks for 提交代码、写 commit message、创建 git commit、规范提交信息.
+description: 通过交互式确认创建安全清晰的 Git 提交，包含变更检查、提交信息生成、执行提交，以及提交后是否 push 的 AskQuestion 选择。适用于用户提到提交代码、写 commit message、创建 git commit、规范提交信息、确认提交、是否 push 等场景。
 ---
 
 # Git Commit
